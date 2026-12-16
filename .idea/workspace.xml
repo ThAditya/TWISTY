@@ -1,19 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a8746878-8e54-4918-9a3e-a0d82edf7de2" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.gitattributes" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.mvn/wrapper/maven-wrapper.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mvnw" beforeDir="false" afterPath="$PROJECT_DIR$/backend/mvnw" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/mvnw.cmd" beforeDir="false" afterPath="$PROJECT_DIR$/backend/mvnw.cmd" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/backend/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/example/twistyecommerce/TwistyEcommerceApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/example/twistyecommerce/TwistyEcommerceApplication.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/example/twistyecommerce/TwistyEcommerceApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/test/java/com/example/twistyecommerce/TwistyEcommerceApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/java/com/example/twistyecommerce/product/model/Product.java" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/java/com/example/twistyecommerce/product/model/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/backend/src/main/resources/application.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -30,70 +25,89 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;ThAditya&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/ThAditya/TWISTY.git&quot;,
+    &quot;accountId&quot;: &quot;a295f620-e87e-4b63-b8a3-826be36719ed&quot;
+  }
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/backend/src/main/java/com/example/twistyecommerce/common/response/ApiError.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="HttpClientOnboardingState">{
+  &quot;isOnboardingCommentShown&quot;: true
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
-        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="customMavenHome" value="C:\Program Files\Apache\maven\apache-maven-3.9.16" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
       </MavenGeneralSettings>
     </option>
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0579597666617936E-6" />
-      <entry key="MS500" value="0.12691833828025764" />
-      <entry key="S2" value="1.3554715852430803" />
-      <entry key="S5" value="2.72556831867313" />
-      <entry key="S10" value="4.280028134495089" />
-      <entry key="S30" value="7.9979867945138805" />
-      <entry key="S60" value="12.414318501007756" />
-      <entry key="M2" value="18.976657096608008" />
-      <entry key="M5" value="32.63596430229906" />
-      <entry key="M10" value="55.53307994555131" />
-      <entry key="M15" value="80.1891109139654" />
-      <entry key="M30" value="148.8935686305215" />
-      <entry key="H1" value="240.8611470978282" />
-      <entry key="H2" value="324.87283851012205" />
-      <entry key="H4" value="383.29271612437964" />
-      <entry key="D1" value="443.4766734990067" />
-      <entry key="W1" value="455.035126234204" />
+      <entry key="MS100" value="1.000000000000002" />
+      <entry key="MS500" value="1.0011533131459274" />
+      <entry key="S2" value="1.1842836521613878" />
+      <entry key="S5" value="1.5083873366459781" />
+      <entry key="S10" value="1.7130128586820703" />
+      <entry key="S30" value="1.8933722413256082" />
+      <entry key="S60" value="1.9451837077127432" />
+      <entry key="M2" value="1.9722055892210983" />
+      <entry key="M5" value="1.9887881332175001" />
+      <entry key="M10" value="1.994580829512421" />
+      <entry key="M15" value="2.0143641216739114" />
+      <entry key="M30" value="3.9595569054342015" />
+      <entry key="H1" value="24.633067699608816" />
+      <entry key="H2" value="82.7310818528362" />
+      <entry key="H4" value="169.9319429596556" />
+      <entry key="D1" value="705.4287976280419" />
+      <entry key="W1" value="1245.6599417065886" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0000078940074009" />
-      <entry key="S2" value="1.0686098738323935" />
-      <entry key="S5" value="1.6168761954118014" />
-      <entry key="S10" value="2.895714456736033" />
-      <entry key="S30" value="7.336439647782673" />
-      <entry key="S60" value="11.118523290405141" />
-      <entry key="M2" value="15.634475327879088" />
-      <entry key="M5" value="23.834156703731885" />
-      <entry key="M10" value="30.37319249099099" />
-      <entry key="M15" value="33.55057902786576" />
-      <entry key="M30" value="37.770546243394854" />
-      <entry key="H1" value="40.88350803679285" />
-      <entry key="H2" value="43.056684685114185" />
-      <entry key="H4" value="44.40627848065526" />
-      <entry key="D1" value="45.714618734570514" />
-      <entry key="W1" value="45.958705575402995" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="7.607720438621512E-113" />
+      <entry key="S60" value="1.9307364940896749E-56" />
+      <entry key="M2" value="4.210191535997279E-28" />
+      <entry key="M5" value="1.0233678274131453E-10" />
+      <entry key="M10" value="1.0118509732064976E-4" />
+      <entry key="M15" value="0.011648865935608207" />
+      <entry key="M30" value="1.5358347966781047" />
+      <entry key="H1" value="18.870002310072678" />
+      <entry key="H2" value="68.95507811246964" />
+      <entry key="H4" value="149.54963818101777" />
+      <entry key="D1" value="514.0393272985237" />
+      <entry key="W1" value="760.0998168761151" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.520425659504572E-6" />
-      <entry key="MS500" value="0.17175699954084278" />
-      <entry key="S2" value="1.730735800112577" />
-      <entry key="S5" value="3.824170072949932" />
-      <entry key="S10" value="6.741843045851038" />
-      <entry key="S30" value="15.026358200546161" />
-      <entry key="S60" value="23.302605616639543" />
-      <entry key="M2" value="34.44369009753335" />
-      <entry key="M5" value="56.36080865252325" />
-      <entry key="M10" value="85.83367081666827" />
-      <entry key="M15" value="113.68515544331767" />
-      <entry key="M30" value="186.63257949589047" />
-      <entry key="H1" value="281.72727551443904" />
-      <entry key="H2" value="367.9202715105322" />
-      <entry key="H4" value="427.6941950791119" />
-      <entry key="D1" value="489.19046435274646" />
-      <entry key="W1" value="500.99371279726125" />
+      <entry key="MS100" value="2.1401506868067266E-4" />
+      <entry key="MS500" value="0.18458385735130428" />
+      <entry key="S2" value="0.7371249540751992" />
+      <entry key="S5" value="1.211708291782942" />
+      <entry key="S10" value="1.524938903311705" />
+      <entry key="S30" value="1.8184453020769575" />
+      <entry key="S60" value="1.9059169274363525" />
+      <entry key="M2" value="1.9520980371671612" />
+      <entry key="M5" value="1.98062819710947" />
+      <entry key="M10" value="1.9905818596918274" />
+      <entry key="M15" value="2.023245125932624" />
+      <entry key="M30" value="5.492119686823686" />
+      <entry key="H1" value="43.49093720352576" />
+      <entry key="H2" value="151.66516464698884" />
+      <entry key="H4" value="319.4594143833434" />
+      <entry key="D1" value="1219.455418328329" />
+      <entry key="W1" value="2005.7570097830755" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -101,6 +115,9 @@
   &quot;fromUser&quot;: false
 }</component>
   <component name="ProjectId" id="3NO0b5viHoeMik9AQ3yRfqeMBEj" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="1" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
@@ -108,18 +125,30 @@
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
     &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.TwistyEcommerceApplication.executor&quot;: &quot;Debug&quot;,
     &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
     &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/av414/OneDrive/Desktop/Twisty-Ecommerce/Twisty-Ecommerce&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;
   }
 }</component>
   <component name="RecentsManager">
@@ -127,6 +156,16 @@
       <recent name="C:\Users\av414\OneDrive\Desktop\Twisty-Ecommerce\Twisty-Ecommerce\backend" />
       <recent name="C:\Users\av414\OneDrive\Desktop\Twisty-Ecommerce\Twisty-Ecommerce" />
     </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="TwistyEcommerceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="Twisty-Ecommerce" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.example.twistyecommerce.TwistyEcommerceApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>

@@ -1,4 +1,5 @@
 package com.example.twistyecommerce.product.model;
+import com.example.twistyecommerce.product.enums.ProductCategory;
 
 import java.math.BigDecimal;
 import java.util.ArrayList;
@@ -17,6 +18,16 @@ public class Product {
 
     public Product() {
         this.images = new ArrayList<String>();
+    }
+
+    private ProductCategory category;
+
+    public ProductCategory getCategory() {
+        return category;
+    }
+
+    public void setCategory(ProductCategory category) {
+        this.category = category;
     }
 
     public Product(Long id, String name, String description, BigDecimal price, Integer stockQty, String sku, Boolean active, List<String> images) {
@@ -88,7 +99,7 @@ public class Product {
     public List<String> getImages(){
         return images;
     }
-    public void getImages(List<String> images){
+    public void setImages(List<String> images){
         this.images = images != null ? new ArrayList<String>(images) : new ArrayList<String>();
     }
 }
